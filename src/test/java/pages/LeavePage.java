@@ -39,8 +39,10 @@ public class LeavePage {
     WebElement recordsFoundMessage;
 
     public void applyLeave(String fromDate, String toDate) {
-        Utils.waitForElementToBeVisible(driver, fromDateField);
+//        Utils.waitForElementToBeVisible(driver, fromDateField);
+        fromDateField.click();
         fromDateField.clear();
+        toDateField.click();
         toDateField.clear();
         fromDateField.sendKeys(fromDate);
         toDateField.sendKeys(toDate);
